@@ -71,3 +71,7 @@ Este workflow automatiza todo o processo:
 ## 💼 Contexto
 
 Projeto desenvolvido com foco em **automação para QA**, aplicando n8n em problemas reais do cotidiano e buscando redução de esforço manual e aumento de qualidade nos testes.
+
+<img width="1437" height="666" alt="image" src="https://github.com/user-attachments/assets/91c9c573-67d0-43c0-9c07-677b907d6d47" />
+<img width="1438" height="399" alt="image" src="https://github.com/user-attachments/assets/99ed6360-3ae7-4150-98ae-c499bea2f5db" />
+
